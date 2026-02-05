@@ -126,6 +126,10 @@
       { "label": "Terms and privacy", "slug": "docs/tos-privacy" },
       { "label": "Troubleshooting", "slug": "docs/troubleshooting" },
       { "label": "Uninstall", "slug": "docs/cli/uninstall" },
+      {
+        "label": "Vercel Speed Insights",
+        "slug": "docs/vercel-speed-insights"
+      },
       { "label": "Vercel Web Analytics", "slug": "docs/vercel-web-analytics" }
     ]
   },
